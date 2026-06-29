@@ -1,0 +1,23 @@
+{
+  "name": "labconnect-frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@babel/core": "7.29.7",
+    "@babel/types": "7.29.7",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.2.1",
+    "react": "19.2.5",
+    "react-dom": "19.2.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "vite": "^6.4.3"
+  }
+}

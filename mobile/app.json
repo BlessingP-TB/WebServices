@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "LabConnect Mobile",
+    "slug": "labconnect-mobile",
+    "sdkVersion": "54.0.0",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android", "web"]
+  }
+}

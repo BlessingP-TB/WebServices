@@ -1,0 +1,13 @@
+{
+    "private":  true,
+    "type":  "module",
+    "scripts":  {
+                    "generate": "npx prisma generate --schema ../prisma/schema.prisma --no-engine",
+                    "dev":  "npm run generate && node ../src/server.js",
+                    "start":  "npm run generate && node ../src/server.js"
+                },
+    "dependencies":  {
+                         "@prisma/client":  "^6.15.0",
+                         "prisma":  "^6.15.0"
+                     }
+}

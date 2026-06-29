@@ -1,0 +1,21 @@
+{
+  "name": "labconnect-workspace",
+  "private": true,
+  "version": "0.0.0",
+  "workspaces": [
+    "frontend",
+    "backend",
+    "mobile"
+  ],
+  "devDependencies": {
+    "babel-preset-expo": "^9.3.0"
+  },
+  "scripts": {
+    "dev": "npm run dev:backend",
+    "dev:frontend": "npm run dev --workspace frontend",
+    "build:frontend": "npm run build --workspace frontend",
+    "dev:backend": "npm run dev --workspace backend",
+    "build:backend": "npm run build --workspace backend",
+    "dev:mobile": "npm run start --workspace mobile"
+  }
+}

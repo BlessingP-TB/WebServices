@@ -1,0 +1,24 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^node -e \"\nimport \\{ extractRegistrationData \\} from '\\./src/services/RegistrationService\\.js';\nconst rawText = 'PROOF OF REGISTRATION\\\\nStudent Name: Boitumelo Mokwena\\\\nStudent Number: 220043140\\\\nCampus: Pretoria\\\\nQualification: Diploma in Business Administration\\\\nRegistration Period: Semester 1, 2026\\\\nInstitution: Tshwane University of Technology';\nconst result = extractRegistrationData\\(rawText\\);\nconsole\\.log\\(JSON\\.stringify\\(result, null, 2\\)\\);\n\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^npm --prefix backend run dev$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^Set-Location 'C:\\\\Users\\\\angel\\\\Downloads\\\\LabSync-WorkingDir\\\\LabSync-WorkingDir\\\\backend'; node --check src/email\\.js$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^Set-Location 'C:\\\\Users\\\\angel\\\\Downloads\\\\LabSync-WorkingDir\\\\LabSync-WorkingDir\\\\backend'; node --input-type=module -e \"import 'dotenv/config'; import \\{ emailTemplates \\} from '\\./src/email\\.js'; const signup = emailTemplates\\.signupWelcome\\(\\{ name: 'Test', email: 'test@example\\.com', password: 'demo', role: 'Student', verifyUrl: 'https://example\\.com', verificationToken: '1234' \\}\\); const reset = emailTemplates\\.passwordReset\\(\\{ name: 'Test', resetLink: 'https://example\\.com/reset' \\}\\); console\\.log\\(JSON\\.stringify\\(\\{ signupSubject: signup\\.subject, resetSubject: reset\\.subject, from: process\\.env\\.SMTP_FROM ; process\\.env\\.SMTP_USER \\}, null, 2\\)\\);\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^Set-Location 'C:\\\\Users\\\\angel\\\\Downloads\\\\LabSync-WorkingDir\\\\LabSync-WorkingDir\\\\backend'; node --input-type=module -e \"import 'dotenv/config'; import \\{ emailTemplates \\} from '\\./src/email\\.js'; const signup = emailTemplates\\.signupWelcome\\(\\{ name: 'Test', email: 'test@example\\.com', password: 'demo', role: 'Student', verifyUrl: 'https://example\\.com', verificationToken: '1234' \\}\\); const reset = emailTemplates\\.passwordReset\\(\\{ name: 'Test', resetLink: 'https://example\\.com/reset' \\}\\); console\\.log\\(JSON\\.stringify\\(\\{ signupSubject: signup\\.subject, resetSubject: reset\\.subject, signupBodyHasLabSync: signup\\.html\\.includes\\('LabSync'\\), resetBodyHasLabSync: reset\\.html\\.includes\\('LabSync'\\), senderFrom: \\(process\\.env\\.SMTP_FROM ; process\\.env\\.SMTP_USER\\) \\}, null, 2\\)\\);\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}

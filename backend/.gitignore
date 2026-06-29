@@ -1,0 +1,9 @@
+node_modules/
+npm-debug.log
+.env.local
+.env.*.local
+distnpm run dev
+.vscode
+.DS_Store
+prisma/dev.db
+.next

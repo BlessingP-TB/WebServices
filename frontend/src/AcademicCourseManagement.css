@@ -1,0 +1,227 @@
+.academic-course-management {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.academic-course-management .header,
+.academic-course-management .form-container,
+.academic-course-management .filters,
+.academic-course-management .empty-state,
+.academic-course-management .table-container {
+  background: var(--panel, #fff);
+  border: 1px solid var(--line, #dbe5f3);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+.academic-course-management .header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.15rem 1.25rem;
+}
+
+.academic-course-management .header h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: var(--ink, #0e1a2b);
+}
+
+.academic-course-management .form-container {
+  padding: 1.25rem;
+}
+
+.academic-course-management .filters {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(240px, .9fr);
+  gap: .9rem;
+  padding: .9rem 1rem;
+}
+
+.academic-course-management .search-bar,
+.academic-course-management .faculty-filter {
+  min-width: 0;
+}
+
+.academic-course-management .search-bar input,
+.academic-course-management .faculty-filter select,
+.academic-course-management .form-group input,
+.academic-course-management .form-group select {
+  width: 100%;
+  border: 1px solid var(--line, #dbe5f3);
+  border-radius: 12px;
+  padding: .8rem .95rem;
+  background: #fff;
+  color: var(--ink, #0e1a2b);
+  transition: border-color .15s ease, box-shadow .15s ease, transform .15s ease;
+}
+
+.academic-course-management .search-bar input:focus,
+.academic-course-management .faculty-filter select:focus,
+.academic-course-management .form-group input:focus,
+.academic-course-management .form-group select:focus {
+  outline: none;
+  border-color: var(--blue, #1353c8);
+  box-shadow: 0 0 0 4px rgba(19, 83, 200, 0.1);
+}
+
+.academic-course-management .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: .45rem;
+  margin-bottom: 1rem;
+}
+
+.academic-course-management .form-group label {
+  font-size: .82rem;
+  font-weight: 700;
+  color: var(--muted, #5b6f88);
+}
+
+.academic-course-management .form-actions {
+  display: flex;
+  gap: .75rem;
+  flex-wrap: wrap;
+}
+
+.academic-course-management .btn-primary,
+.academic-course-management .btn-success,
+.academic-course-management .btn-secondary,
+.academic-course-management .btn-icon {
+  border: 0;
+  border-radius: 12px;
+  font: inherit;
+  transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease, opacity .15s ease;
+}
+
+.academic-course-management .btn-primary,
+.academic-course-management .btn-success {
+  background: var(--blue, #1353c8);
+  color: #fff;
+  padding: .8rem 1rem;
+  font-weight: 700;
+  box-shadow: 0 10px 20px rgba(19, 83, 200, 0.16);
+}
+
+.academic-course-management .btn-secondary {
+  background: #eef3fb;
+  color: var(--ink, #0e1a2b);
+  padding: .8rem 1rem;
+  font-weight: 700;
+}
+
+.academic-course-management .btn-primary:hover:not(:disabled),
+.academic-course-management .btn-success:hover:not(:disabled),
+.academic-course-management .btn-secondary:hover:not(:disabled),
+.academic-course-management .btn-icon:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.academic-course-management .btn-primary:disabled,
+.academic-course-management .btn-success:disabled,
+.academic-course-management .btn-secondary:disabled,
+.academic-course-management .btn-icon:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+.academic-course-management .empty-state {
+  padding: 2rem 1.25rem;
+  text-align: center;
+  color: var(--muted, #5b6f88);
+}
+
+.academic-course-management .table-container {
+  overflow: hidden;
+}
+
+.academic-course-management .courses-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.academic-course-management .courses-table thead {
+  background: linear-gradient(135deg, var(--blue, #1353c8), #0f47b0);
+  color: #fff;
+}
+
+.academic-course-management .courses-table th,
+.academic-course-management .courses-table td {
+  padding: .9rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--line, #dbe5f3);
+}
+
+.academic-course-management .courses-table thead th {
+  color: #fff;
+}
+
+.academic-course-management .courses-table tbody tr:hover {
+  background: #f7faff;
+}
+
+.academic-course-management .courses-table td.faculty {
+  font-weight: 800;
+  color: var(--blue, #1353c8);
+}
+
+.academic-course-management .courses-table td.name {
+  font-weight: 600;
+}
+
+.academic-course-management .courses-table td.duration {
+  color: #4f46e5;
+  font-weight: 700;
+}
+
+.academic-course-management .courses-table td.date,
+.academic-course-management .courses-table td.subtle {
+  color: var(--muted, #5b6f88);
+  font-size: .86rem;
+}
+
+.academic-course-management .actions {
+  display: flex;
+  gap: .5rem;
+  align-items: center;
+}
+
+.academic-course-management .btn-icon {
+  width: 2rem;
+  height: 2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #eef3fb;
+}
+
+.academic-course-management .btn-icon.edit:hover:not(:disabled) { background: #e2efff; }
+.academic-course-management .btn-icon.delete:hover:not(:disabled) { background: #fff0f0; }
+
+@media (max-width: 860px) {
+  .academic-course-management .filters {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .academic-course-management .header,
+  .academic-course-management .form-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .academic-course-management .courses-table,
+  .academic-course-management .courses-table tbody,
+  .academic-course-management .courses-table tr,
+  .academic-course-management .courses-table td,
+  .academic-course-management .courses-table th {
+    font-size: .9rem;
+  }
+
+  .academic-course-management .actions {
+    flex-wrap: wrap;
+  }
+}

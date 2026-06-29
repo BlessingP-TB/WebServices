@@ -1,0 +1,21 @@
+FROM node:20-alpine
+
+WORKDIR /app
+
+# Copy all backend files
+COPY backend/package*.json ./
+COPY backend/src ./src
+COPY backend/prisma ./prisma
+COPY backend/*.sql ./
+
+# Install dependencies  
+RUN npm install --omit=dev
+
+# Generate Prisma client
+RUN npx prisma generate
+
+EXPOSE 3001
+
+ENV NODE_ENV=production PORT=3001
+
+CMD ["node", "src/server.js"]
